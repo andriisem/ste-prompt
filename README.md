@@ -27,6 +27,8 @@ This repo gives you a ready rule set for Claude, ChatGPT, Cursor, and other assi
 |---|---|
 | Any assistant (system prompt) | [`STE-RULES.md`](STE-RULES.md) |
 | Claude Code | [`integrations/CLAUDE.md`](integrations/CLAUDE.md) — copy into your project `CLAUDE.md` |
+| Claude Code (skill, on request only) | [`integrations/skills/ste/`](integrations/skills/ste/SKILL.md) — copy the `ste` folder to `~/.claude/skills/` or `.claude/skills/`, then type `/ste` or ask for STE |
+| Agent-to-agent handoffs (Claude Code skill) | [`integrations/skills/ste-handoff/`](integrations/skills/ste-handoff/SKILL.md) — copy the `ste-handoff` folder to `~/.claude/skills/` or `.claude/skills/`. Claude uses it when it delegates to subagents or reports back |
 | Cursor | [`integrations/cursor/ste.mdc`](integrations/cursor/ste.mdc) — copy to `.cursor/rules/` |
 | ChatGPT / Claude.ai | [`integrations/custom-instructions.txt`](integrations/custom-instructions.txt) — paste into custom instructions or preferences |
 
